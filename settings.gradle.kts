@@ -4,7 +4,7 @@ plugins {
 }
 
 develocity {
-    server.set("https://ge.micronaut.io")
+    server.set("https://develocity.micronaut.io")
     buildScan {
         publishing.onlyIf { it.isAuthenticated }
         val vendor = providers.systemProperty("java.vendor")
